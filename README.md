@@ -1,4 +1,4 @@
-# ForensicSketch — Prompt-Based AI Facial Composite Generator
+# ForensicSketch — Prompt-Based AI Facial Composite Generator .🤖
 
 Academic prototype in development.
 
