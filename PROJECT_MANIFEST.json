@@ -1,0 +1,6 @@
+{
+  "project": "ForensicSketch",
+  "status": "development",
+  "dataset": "CelebA (external; not bundled)",
+  "pipeline": "prompt -> parser -> 40 attributes -> cGAN -> candidates -> VAE refinement -> case/report"
+}

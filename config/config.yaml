@@ -1,0 +1,9 @@
+image_size: 128
+latent_dim: 128
+num_attributes: 40
+batch_size: 32
+cgan_epochs: 20
+vae_epochs: 5
+lr: 0.0002
+beta1: 0.5
+beta2: 0.999
